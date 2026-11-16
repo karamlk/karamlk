@@ -18,7 +18,7 @@
 I'm a backend-focused developer specializing in **Laravel** and modern API architecture.  
 I design backend systems with a focus on scalability, data integrity, and production constraints.
 
-- 🔒 Concurrency & data integrity (row locking, distributed locks, transactional guarantees)
+- 🔒 Concurrency & data integrity (row locking, distributed locks, transactional guarantees, idempotent payment flows)
 - 🧹 Clean, maintainable code (Service Layer, SOLID)
 - 🧪 Automated testing (PHPUnit — up to 85% coverage)
 - ⚙️ Scalable backend systems (queues, CI/CD, Docker)
@@ -41,6 +41,8 @@ I've built multiple production-style systems across **construction, healthcare, 
 **Backend**
 <div align="left">
   <img src="https://skillicons.dev/icons?i=php,laravel,mysql" height="46" />
+  <img src="https://skills.syvixor.com/api/icons?i=stripe" height="46" />
+  
 </div>
 
 
@@ -67,7 +69,7 @@ I've built multiple production-style systems across **construction, healthcare, 
 | Project | Stack & Architecture | Key Highlights | Link |
 |--------|---------------------|---------------|------|
 | 🏗️ **Renova**  | Laravel · MySQL · Redis · Sanctum | 50+ endpoints · Multi-role platform · Pessimistic locking for wallet integrity · 170-test PHPUnit suite | [<img src="https://img.shields.io/badge/View_Repo-black?style=for-the-badge&logo=github" />](https://github.com/karamlk/renova)
-| 🛒 **Ecommerce Backend** | Laravel · Redis · Horizon · k6 | 98.5% latency reduction · 96% fewer DB queries · 100 concurrent users validated | [<img src="https://img.shields.io/badge/View_Repo-black?style=for-the-badge&logo=github" />](https://github.com/karamlk/ecommerce-backend-api) <br/> [<img src="https://img.shields.io/badge/Postman_Docs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />](https://github.com/karamlk/ecommerce-backend-api/tree/main/postman) |
+| 🛒 **E-commerce (Full-Stack)** | Laravel · Stripe · Redis · Horizon · React · k6 | Stripe PaymentIntents + signed webhooks · Idempotent payments with reconciliation · 98.5% latency reduction · 96% fewer DB queries · 100 concurrent users validated | [<img src="https://img.shields.io/badge/View_Repo-black?style=for-the-badge&logo=github" />](https://github.com/karamlk/ecommerce-backend-api) <br/> [<img src="https://img.shields.io/badge/Postman_Docs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />](https://github.com/karamlk/ecommerce-backend-api/tree/main/postman) |
 | 🏥 **Pharmacy Management System** | Laravel · Service Layer · MySQL · Docker | 85% test coverage · Inventory & suppliers · CI/CD pipeline | [<img src="https://img.shields.io/badge/Live_API-3B82F6?style=for-the-badge" />](https://pharmacy-management-x6ta.onrender.com) <br/> [<img src="https://img.shields.io/badge/Postman_Docs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />](https://github.com/karamlk/pharmacy-management-backend/tree/main/postman) <br/>[<img src="https://img.shields.io/badge/View_Repo-black?style=for-the-badge&logo=github" />](https://github.com/karamlk/pharmacy-management-backend)|
 | ✈️ **Travel Agency System** | Laravel API · React Dashboard | Booking & refunds · Analytics · Scalable UUID design | [<img src="https://img.shields.io/badge/View_Repo-black?style=for-the-badge&logo=github" />](https://github.com/karamlk/travel-agency) <br/> [<img src="https://img.shields.io/badge/Postman_Docs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />](https://github.com/karamlk/travel-agency/tree/main/backend/postman) |
 
