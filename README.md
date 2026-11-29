@@ -124,6 +124,10 @@ I've built multiple production-style systems across **construction, healthcare, 
 </div>
 
 <div align="center">
+  <img src="https://komarev.com/ghpvc/?username=karamlk&label=Profile%20Views&color=3B82F6&style=flat-square" />
+</div>
+
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:3B82F6,100:0d1117" width="100%"/>
 </div>
 
