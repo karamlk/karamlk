@@ -23,6 +23,7 @@
 
 &emsp; [![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?logo=php&logoColor=white)](https://www.php.net/)
 &emsp; [![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/)
+&emsp; [![Stripe](https://img.shields.io/badge/Stripe-%23635BFF.svg?logo=stripe&logoColor=white)](https://stripe.com/)
 
 ### 👉 Frontend Development
 
@@ -120,55 +121,41 @@
 | ✈️ **Travel Agency System** | Laravel API · React Dashboard · MySQL (Clever Cloud) | Booking & refunds · Analytics · UUID-based resource identification · Deployed on Render & Netlify | <a href="https://travel-agency-n8cd.netlify.app/" target="_blank"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"></a><br/><a href="https://travel-agency-api-z8hz.onrender.com" target="_blank"><img alt="Live API" src="https://img.shields.io/badge/Live_API-3B82F6?style=for-the-badge"></a><br/><a href="https://github.com/karamlk/travel-agency" target="_blank"><img alt="View Repo" src="https://img.shields.io/badge/View_Repo-black?style=for-the-badge&logo=github&logoColor=white"></a><br/><a href="https://karamlk.github.io/travel-agency/" target="_blank"><img alt="Swagger UI" src="https://img.shields.io/badge/Swagger_UI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"></a><br/><a href="https://github.com/karamlk/travel-agency/tree/main/backend/postman" target="_blank"><img alt="Postman Docs" src="https://img.shields.io/badge/Postman_Docs-FF6C37?style=for-the-badge&logo=postman&logoColor=white"></a> |
 
 ---
-## 📊 GitHub Stats (Expand to View)
+
+## 📊 Github Stats (Expand to View)
 
 <details>
   <summary><b>💻 GitHub Profile Stats</b></summary>
-  <br/>
-
-  <div align="center">
-    <a href="https://github.com/karamlk">
-      <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=karamlk&hide=html,css,blade&theme=algolia" />
-    </a>
-    <a href="https://github.com/karamlk">
-      <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=karamlk&theme=algolia" />
-    </a>
-  </div>
-
-  <div align="center">
-    <a href="https://github.com/karamlk">
-      <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=karamlk&theme=algolia" />
-    </a>
-    <a href="https://github.com/karamlk">
-      <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=karamlk&theme=algolia&utcOffset=3" />
-    </a>
-  </div>
 
   <br/>
-
-  <div align="center">
+  <p align="center">
     <a href="https://github.com/karamlk">
-      <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=karamlk&hide=html,css,blade&theme=algolia" />
+      <img align="center" src="https://github-readme-stats.vercel.app/api?username=karamlk&show_icons=true&locale=en&theme=algolia" alt="karamlk stats" height="192px"/>
     </a>
-  </div>
+  </p>
 
-  <br/>
+  <p align="center">
+    <a href="https://github.com/karamlk">
+      <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=karamlk&show_icons=true&locale=en&layout=compact&theme=algolia" alt="karamlk top languages" height="192px"/>
+    </a>
+  </p>
+
+<br/>
+
 </details>
 
 <details>
-  <summary><b>⚡ Recent GitHub Activity</b></summary>
+  <summary><b>⚡ Recent Activity</b></summary>
   <br/>
-
-  <div align="center">
+  <p align="center">
     <a href="https://github.com/karamlk">
-      <img alt="Karam's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=karamlk&theme=github-compact&hide_border=true&bg_color=0d1117&color=3B82F6&line=3B82F6&point=FF6B35&area=true&area_color=3B82F6" />
+      <img width="90%" alt="Karam's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=karamlk&custom_title=Karam%20Alrifai's%20Contribution%20Graph&theme=react-dark" />
     </a>
-  </div>
-
+  </p>
   <br/>
 </details>
 
----
+<br/>
 
 ## 📫 Let's Connect
 
