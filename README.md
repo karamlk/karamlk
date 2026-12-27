@@ -149,7 +149,7 @@
   <br/>
   <p align="center">
     <a href="https://github.com/karamlk">
-      <img width="90%" alt="Karam's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=karamlk&custom_title=Karam%20Alrifai's%20Contribution%20Graph&theme=react-dark" />
+      <img width="90%" alt="Karam's Activity Graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=karamlk&custom_title=Karam%20Alrifai%27s%20Contribution%20Graph&theme=react-dark" />
     </a>
   </p>
   <br/>
